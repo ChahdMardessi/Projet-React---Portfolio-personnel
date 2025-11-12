@@ -1,0 +1,107 @@
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  background: linear-gradient(135deg, #fff0f5, #fde2e4); /* fond rose clair */
+  font-family: "Poppins", sans-serif;
+  padding: 40px;
+}
+
+/* --- Conteneur principal --- */
+.home-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(255, 182, 193, 0.4); /* ombre rosée */
+  padding: 50px;
+  max-width: 1100px;
+  width: 100%;
+  gap: 40px;
+}
+
+/* --- Partie gauche --- */
+.left-section {
+  flex: 1;
+  text-align: center;
+}
+
+.left-section h1 {
+  color: #c2185b; /* rose foncé élégant */
+  margin-bottom: 25px;
+}
+
+.profile-image {
+  width: 230px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 182, 193, 0.6);
+}
+
+.profile-info h3,
+.profile-info h4 {
+  color: #555;
+  margin: 5px 0;
+}
+
+/* --- Partie droite : Compétences --- */
+.right-section {
+  flex: 1;
+  text-align: left;
+}
+
+.right-section h2 {
+  color: #c2185b;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #f48fb1; /* ligne rose clair */
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills-list li {
+  background-color: #fce4ec; /* rose pâle */
+  color: #ad1457; /* texte rose soutenu */
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.skills-list li:hover {
+  background-color: #f06292;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .home-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .right-section {
+    margin-top: 30px;
+    text-align: center;
+  }
+}
